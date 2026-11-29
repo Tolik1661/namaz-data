@@ -8,7 +8,7 @@
  "madhab": "hanafi",
  "source": "muftiyat.kg (ДУМ Кыргызстана, официальный API, ханафитский мазхаб)",
  "source_url": "https://muftiyat.kg/ru/calendar/",
- "updated": "2026-11-29T01:59:58Z",
+ "updated": "2026-11-29T10:54:12Z",
  "year": 2026,
  "month": 11,
  "days": [
@@ -257,12 +257,12 @@
   },
   {
    "date": "2026-11-28",
-   "fajr": "06:29",
-   "sunrise": "08:10",
-   "dhuhr": "12:51",
-   "asr": "15:51",
-   "maghrib": "17:38",
-   "isha": "19:00"
+   "fajr": "06:25",
+   "sunrise": "08:06",
+   "dhuhr": "12:47",
+   "asr": "15:47",
+   "maghrib": "17:34",
+   "isha": "18:56"
   },
   {
    "date": "2026-11-29",
