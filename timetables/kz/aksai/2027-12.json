@@ -6,9 +6,9 @@
  "lon": 53.020868,
  "timezone": "Asia/Almaty",
  "madhab": "hanafi",
- "source": "muftyat.kz (расчёт по методике Духовного управления мусульман Казахстана)",
- "source_url": "https://github.com/Tolik1661/namaz-data/blob/main/scripts/official_feeds.py",
- "updated": "2026-12-01T10:00:01Z",
+ "source": "muftyat.kz (Духовное управление мусульман Казахстана — официальная таблица)",
+ "source_url": "https://www.muftyat.kz/ru/namaz_times/",
+ "updated": "2026-12-02T16:51:18Z",
  "year": 2027,
  "month": 12,
  "days": [
