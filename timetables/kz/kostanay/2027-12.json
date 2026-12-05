@@ -6,9 +6,9 @@
  "lon": 63.6354,
  "timezone": "Asia/Qostanay",
  "madhab": "hanafi",
- "source": "muftyat.kz (расчёт по методике Духовного управления мусульман Казахстана)",
- "source_url": "https://github.com/Tolik1661/namaz-data/blob/main/scripts/official_feeds.py",
- "updated": "2026-12-01T10:00:16Z",
+ "source": "muftyat.kz (Духовное управление мусульман Казахстана — официальная таблица)",
+ "source_url": "https://www.muftyat.kz/ru/namaz_times/",
+ "updated": "2026-12-05T02:58:00Z",
  "year": 2027,
  "month": 12,
  "days": [
@@ -260,7 +260,7 @@
    "fajr": "07:11",
    "sunrise": "08:55",
    "dhuhr": "12:52",
-   "asr": "14:51",
+   "asr": "14:52",
    "maghrib": "16:39",
    "isha": "18:23"
   },
