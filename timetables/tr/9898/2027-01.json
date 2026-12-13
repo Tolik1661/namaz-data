@@ -8,7 +8,7 @@
  "madhab": "shafi",
  "source": "Diyanet (namazvakitleri.diyanet.gov.tr)",
  "source_url": "https://namazvakitleri.diyanet.gov.tr/tr-TR/9898/vakitler",
- "updated": "2026-11-01T11:43:41Z",
+ "updated": "2026-12-13T19:35:49Z",
  "year": 2027,
  "month": 1,
  "days": [
@@ -34,7 +34,7 @@
    "date": "2027-01-03",
    "fajr": "06:08",
    "sunrise": "07:40",
-   "dhuhr": "12:31",
+   "dhuhr": "12:32",
    "asr": "14:52",
    "maghrib": "17:13",
    "isha": "18:39"
