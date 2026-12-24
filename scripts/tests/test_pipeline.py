@@ -249,6 +249,64 @@ class NextYearAlerts(unittest.TestCase):
         self.assertIn("aaa/1", err.getvalue())
 
 
+class DumkbrGlyphPdf(unittest.TestCase):
+    """График на 2027 год вышел со шрифтом без имён букв: вместо текста номера глифов"""
+
+    @staticmethod
+    def pages(year, table):
+        """Страницы в том виде, в каком их отдаёт pypdf: пятница жирным — другим набором глифов"""
+        plain = dict(zip("0123456789:", ("68", "74", "65", "73", "75", "81", "69", "72", "76", "71", "70")))
+        bold = dict(zip("0123456789:", ("38", "59", "37", "62", "63", "85", "60", "39", "64", "61", "24")))
+        names = [("66", "67"), ("77", "78"), ("79", "80"), ("77", "82"), ("8", "23"), ("66", "83"), ("84", "82")]
+        out = []
+        for month in range(1, 13):
+            lines = ["/33 /9 /10 /34/12 /17\u25a1 " + " ".join("/" + bold[c] for c in str(year)) + " \u25a1/40 /26"]
+            for ds in sorted(d for d in table if d[5:7] == f"{month:02d}"):
+                day = date.fromisoformat(ds)
+                font = bold if day.weekday() == 4 else plain
+                cells = [str(day.day)] + table[ds]
+                coded = [" ".join("/" + font[c] for c in cell) for cell in cells]
+                coded.insert(1, " ".join("/" + g for g in names[day.weekday()]))
+                lines.append("\u25a1 ".join(coded) + "\u25a1")
+            out.append("\n".join(lines))
+        return out
+
+    def setUp(self):
+        self.table = json.loads((SCRIPTS / "data" / "dumkbr" / "2027.json").read_text(encoding="utf-8"))
+
+    def parse(self, pages):
+        with contextlib.redirect_stderr(io.StringIO()):
+            return dumkbr.parse_glyph_pages(pages)
+
+    def test_table_restored_from_glyph_numbers(self):
+        self.assertEqual(self.parse(self.pages(2027, self.table)), (2027, self.table))
+
+    def test_swapped_pages_rejected(self):
+        # Январь и октябрь 2027 начинаются с пятницы и оба по 31 дню — ловит только проверка соседних дней
+        pages = self.pages(2027, self.table)
+        pages[0], pages[9] = pages[9], pages[0]
+        with self.assertRaises(ValueError):
+            self.parse(pages)
+
+    def test_wrong_weekday_and_lost_row_rejected(self):
+        with self.assertRaises(ValueError):
+            self.parse([p.replace("/37 /38 /37 /39", "/37 /38 /37 /64") for p in self.pages(2027, self.table)])
+        pages = self.pages(2027, self.table)
+        pages[4] = "\n".join(pages[4].split("\n")[:-1])
+        with self.assertRaises(ValueError):
+            self.parse(pages)
+
+    def test_file_name_changes_every_year(self):
+        for name in ("2026kbr.pdf", "01График намазов на 2027 год по КБР.pdf"):
+            html = f'"name":"{name}" weblink_get {{"url": "https://srv"}}'.encode()
+
+            def fake_http(url, **kw):
+                return b"https://cloud.mail.ru/public/aaa/1" if url == "https://kbrdum.ru/" else html
+            with self.subTest(name=name), mock.patch.object(dumkbr, "http", side_effect=fake_http), \
+                    mock.patch.object(dumkbr, "parse_pdf", return_value=(2027, self.table)):
+                self.assertEqual(list(dumkbr.fetch_online()), [2027])
+
+
 class DiyanetDistrictHorizon(unittest.TestCase):
     """Районы Турции: хранятся текущий месяц и два следующих — от сегодня, а не от начала страницы"""
 
