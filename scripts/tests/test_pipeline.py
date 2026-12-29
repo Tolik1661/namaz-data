@@ -28,6 +28,7 @@ import check_schema                                  # noqa: E402
 import dumkbr                                        # noqa: E402
 import official_feeds                                # noqa: E402
 import parse_diyanet                                 # noqa: E402
+import parse_jakim                                   # noqa: E402
 from calc_engine import Profile, month_schedule      # noqa: E402
 from local_authorities import validate_day, write_json_if_changed  # noqa: E402
 
@@ -305,6 +306,70 @@ class DumkbrGlyphPdf(unittest.TestCase):
             with self.subTest(name=name), mock.patch.object(dumkbr, "http", side_effect=fake_http), \
                     mock.patch.object(dumkbr, "parse_pdf", return_value=(2027, self.table)):
                 self.assertEqual(list(dumkbr.fetch_online()), [2027])
+
+
+class JakimFallback(unittest.TestCase):
+    """API JAKIM не отдал следующий месяц (зоны SGR01/SBH07, декабрь 2026): месяц
+    дописывается резервным расчётом, прогон не красный; без текущего месяца — алерт."""
+
+    CITY = parse_jakim.CITIES[1]   # Шах-Алам
+
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.root = pathlib.Path(self.tmp.name)
+        out = self.root / "timetables" / self.CITY["slug"]
+        out.mkdir(parents=True)
+        # «Официальная» история: расчёт базовой методикой со сдвигом +2 мин, восход −1
+        base = Profile("t", adjust={"fajr": 2, "sunrise": -1, "dhuhr": 2, "asr": 2, "maghrib": 2, "isha": 2},
+                       **parse_jakim.BASE_PROFILE)
+        for y, m in [(2026, 11), (2026, 12)]:
+            days = month_schedule(base, y, m, self.CITY["lat"], self.CITY["lon"], self.CITY["timezone"])
+            (out / f"{y}-{m:02d}.json").write_text(json.dumps(
+                {"source": parse_jakim.SOURCE, "year": y, "month": m, "days": days}), encoding="utf-8")
+        self.addCleanup(self.tmp.cleanup)
+
+    def run_collect(self, fail_months):
+        def fake(city, year, month):
+            if city is self.CITY and (year, month) in fail_months:
+                raise OSError("HTTP Error 404: Not Found")
+            return {**parse_jakim.calc_month(city, year, month), "source": parse_jakim.SOURCE}
+        idx, fails = [], []
+        now = parse_jakim.datetime(2026, 12, 29, tzinfo=parse_jakim.MYT)
+        with mock.patch.object(parse_jakim, "ROOT", self.root), \
+                mock.patch.object(parse_jakim, "CITIES", [self.CITY]), \
+                mock.patch.object(parse_jakim, "parse_city", side_effect=fake), \
+                mock.patch.object(parse_jakim, "datetime", wraps=parse_jakim.datetime) as dt, \
+                contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()):
+            dt.now.return_value = now
+            parse_jakim.collect(idx, fails)
+        return idx, fails
+
+    def test_calibrated_profile_never_earlier_than_official(self):
+        with mock.patch.object(parse_jakim, "ROOT", self.root):
+            prof = parse_jakim.calibrated_profile(self.CITY)
+        self.assertEqual(prof.adjust, {"fajr": 2, "sunrise": -1, "dhuhr": 2, "asr": 2, "maghrib": 2, "isha": 2})
+
+    def test_next_month_missing_is_calculated_not_failure(self):
+        idx, fails = self.run_collect({(2027, 1)})
+        jan = json.loads((self.root / "timetables" / self.CITY["slug"] / "2027-01.json").read_text())
+        self.assertEqual(jan["source"], parse_jakim.CALC_SOURCE)
+        self.assertEqual(len(jan["days"]), 31)
+        for d in jan["days"]:
+            validate_day("t", d)
+        self.assertNotIn("my/shah-alam:2027-01", fails)
+        self.assertEqual([c["source"] for c in idx], [parse_jakim.SOURCE])
+
+    def test_current_month_missing_is_failure_but_official_kept(self):
+        idx, fails = self.run_collect({(2026, 12), (2027, 1)})
+        self.assertIn("my/shah-alam:2026-12", fails)
+        self.assertNotIn("my/shah-alam:2027-01", fails)
+        dec = json.loads((self.root / "timetables" / self.CITY["slug"] / "2026-12.json").read_text())
+        self.assertEqual(dec["source"], parse_jakim.SOURCE)
+        self.assertEqual(len(idx), 1)
+
+    def test_no_history_no_guess(self):
+        with mock.patch.object(parse_jakim, "ROOT", self.root / "empty"):
+            self.assertIsNone(parse_jakim.calibrated_profile(self.CITY))
 
 
 class DiyanetDistrictHorizon(unittest.TestCase):
