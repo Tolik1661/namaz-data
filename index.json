@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T13:46:50Z",
+ "updated": "2026-12-30T02:01:25Z",
  "cities": [
   {
    "slug": "ru/moscow",
@@ -27,16 +27,6 @@
    "country": "RU",
    "lat": 42.8916,
    "lon": 47.6367,
-   "timezone": "Europe/Moscow",
-   "madhab": "shafi",
-   "source": "islamdag.ru (Муфтият Республики Дагестан, шафиитский мазхаб)"
-  },
-  {
-   "slug": "ru/derbent",
-   "name": "Дербент",
-   "country": "RU",
-   "lat": 42.0578,
-   "lon": 48.2899,
    "timezone": "Europe/Moscow",
    "madhab": "shafi",
    "source": "islamdag.ru (Муфтият Республики Дагестан, шафиитский мазхаб)"
@@ -14175,6 +14165,16 @@
    "madhab": "hanafi",
    "source": "kbrdum.ru (Духовное управление мусульман КБР — официальная таблица по республике)",
    "kind": "official"
+  },
+  {
+   "slug": "ru/derbent",
+   "name": "Дербент",
+   "country": "RU",
+   "lat": 42.0578,
+   "lon": 48.2899,
+   "timezone": "Europe/Moscow",
+   "madhab": "shafi",
+   "source": "islamdag.ru (Муфтият Республики Дагестан, шафиитский мазхаб)"
   }
  ]
 }
