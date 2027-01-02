@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T10:02:25Z",
+ "updated": "2027-01-02T02:18:52Z",
  "cities": [
   {
    "slug": "ru/moscow",
@@ -13535,8 +13535,8 @@
    "lon": 103.8501,
    "timezone": "Asia/Singapore",
    "madhab": "shafi",
-   "source": "MUIS (Majlis Ugama Islam Singapura — официальная таблица, data.gov.sg)",
-   "kind": "official"
+   "source": "MUIS (расчёт по методике Majlis Ugama Islam Singapura)",
+   "kind": "calculated"
   },
   {
    "slug": "bg/aytos",
@@ -13546,8 +13546,8 @@
    "lon": 27.252,
    "timezone": "Europe/Sofia",
    "madhab": "shafi",
-   "source": "grandmufti.bg (Главное муфтийство Болгарии — официальная таблица)",
-   "kind": "official"
+   "source": "grandmufti.bg (расчёт по методике Главного муфтийства Болгарии)",
+   "kind": "calculated"
   },
   {
    "slug": "bg/balchik",
@@ -13557,8 +13557,8 @@
    "lon": 28.1681,
    "timezone": "Europe/Sofia",
    "madhab": "shafi",
-   "source": "grandmufti.bg (Главное муфтийство Болгарии — официальная таблица)",
-   "kind": "official"
+   "source": "grandmufti.bg (расчёт по методике Главного муфтийства Болгарии)",
+   "kind": "calculated"
   },
   {
    "slug": "bg/blagoevgrad",
@@ -13568,8 +13568,8 @@
    "lon": 23.0906,
    "timezone": "Europe/Sofia",
    "madhab": "shafi",
-   "source": "grandmufti.bg (Главное муфтийство Болгарии — официальная таблица)",
-   "kind": "official"
+   "source": "grandmufti.bg (расчёт по методике Главного муфтийства Болгарии)",
+   "kind": "calculated"
   },
   {
    "slug": "bg/burgas",
@@ -13579,8 +13579,8 @@
    "lon": 27.4721,
    "timezone": "Europe/Sofia",
    "madhab": "shafi",
-   "source": "grandmufti.bg (Главное муфтийство Болгарии — официальная таблица)",
-   "kind": "official"
+   "source": "grandmufti.bg (расчёт по методике Главного муфтийства Болгарии)",
+   "kind": "calculated"
   },
   {
    "slug": "bg/byala",
@@ -13590,8 +13590,8 @@
    "lon": 25.7366,
    "timezone": "Europe/Sofia",
    "madhab": "shafi",
-   "source": "grandmufti.bg (Главное муфтийство Болгарии — официальная таблица)",
-   "kind": "official"
+   "source": "grandmufti.bg (расчёт по методике Главного муфтийства Болгарии)",
+   "kind": "calculated"
   },
   {
    "slug": "bg/varna",
@@ -13601,8 +13601,8 @@
    "lon": 27.9167,
    "timezone": "Europe/Sofia",
    "madhab": "shafi",
-   "source": "grandmufti.bg (Главное муфтийство Болгарии — официальная таблица)",
-   "kind": "official"
+   "source": "grandmufti.bg (расчёт по методике Главного муфтийства Болгарии)",
+   "kind": "calculated"
   },
   {
    "slug": "bg/velikipreslav",
@@ -13612,8 +13612,8 @@
    "lon": 26.8121,
    "timezone": "Europe/Sofia",
    "madhab": "shafi",
-   "source": "grandmufti.bg (Главное муфтийство Болгарии — официальная таблица)",
-   "kind": "official"
+   "source": "grandmufti.bg (расчёт по методике Главного муфтийства Болгарии)",
+   "kind": "calculated"
   },
   {
    "slug": "bg/velikotarnovo",
@@ -13623,8 +13623,8 @@
    "lon": 25.6321,
    "timezone": "Europe/Sofia",
    "madhab": "shafi",
-   "source": "grandmufti.bg (Главное муфтийство Болгарии — официальная таблица)",
-   "kind": "official"
+   "source": "grandmufti.bg (расчёт по методике Главного муфтийства Болгарии)",
+   "kind": "calculated"
   },
   {
    "slug": "bg/velingrad",
@@ -13634,8 +13634,8 @@
    "lon": 23.9914,
    "timezone": "Europe/Sofia",
    "madhab": "shafi",
-   "source": "grandmufti.bg (Главное муфтийство Болгарии — официальная таблица)",
-   "kind": "official"
+   "source": "grandmufti.bg (расчёт по методике Главного муфтийства Болгарии)",
+   "kind": "calculated"
   },
   {
    "slug": "bg/gornaoryahovitsa",
@@ -13645,8 +13645,8 @@
    "lon": 25.6888,
    "timezone": "Europe/Sofia",
    "madhab": "shafi",
-   "source": "grandmufti.bg (Главное муфтийство Болгарии — официальная таблица)",
-   "kind": "official"
+   "source": "grandmufti.bg (расчёт по методике Главного муфтийства Болгарии)",
+   "kind": "calculated"
   },
   {
    "slug": "bg/gotzedelchev",
@@ -13656,8 +13656,8 @@
    "lon": 23.7281,
    "timezone": "Europe/Sofia",
    "madhab": "shafi",
-   "source": "grandmufti.bg (Главное муфтийство Болгарии — официальная таблица)",
-   "kind": "official"
+   "source": "grandmufti.bg (расчёт по методике Главного муфтийства Болгарии)",
+   "kind": "calculated"
   },
   {
    "slug": "bg/dobrich",
@@ -13667,8 +13667,8 @@
    "lon": 27.8297,
    "timezone": "Europe/Sofia",
    "madhab": "shafi",
-   "source": "grandmufti.bg (Главное муфтийство Болгарии — официальная таблица)",
-   "kind": "official"
+   "source": "grandmufti.bg (расчёт по методике Главного муфтийства Болгарии)",
+   "kind": "calculated"
   },
   {
    "slug": "bg/isperih",
@@ -13678,8 +13678,8 @@
    "lon": 26.8301,
    "timezone": "Europe/Sofia",
    "madhab": "shafi",
-   "source": "grandmufti.bg (Главное муфтийство Болгарии — официальная таблица)",
-   "kind": "official"
+   "source": "grandmufti.bg (расчёт по методике Главного муфтийства Болгарии)",
+   "kind": "calculated"
   },
   {
    "slug": "bg/kavarna",
@@ -13689,8 +13689,8 @@
    "lon": 28.339,
    "timezone": "Europe/Sofia",
    "madhab": "shafi",
-   "source": "grandmufti.bg (Главное муфтийство Болгарии — официальная таблица)",
-   "kind": "official"
+   "source": "grandmufti.bg (расчёт по методике Главного муфтийства Болгарии)",
+   "kind": "calculated"
   },
   {
    "slug": "bg/kaolinovo",
@@ -13700,8 +13700,8 @@
    "lon": 27.1071,
    "timezone": "Europe/Sofia",
    "madhab": "shafi",
-   "source": "grandmufti.bg (Главное муфтийство Болгарии — официальная таблица)",
-   "kind": "official"
+   "source": "grandmufti.bg (расчёт по методике Главного муфтийства Болгарии)",
+   "kind": "calculated"
   },
   {
    "slug": "bg/karlovo",
@@ -13711,8 +13711,8 @@
    "lon": 24.8048,
    "timezone": "Europe/Sofia",
    "madhab": "shafi",
-   "source": "grandmufti.bg (Главное муфтийство Болгарии — официальная таблица)",
-   "kind": "official"
+   "source": "grandmufti.bg (расчёт по методике Главного муфтийства Болгарии)",
+   "kind": "calculated"
   },
   {
    "slug": "bg/karnobat",
@@ -13722,8 +13722,8 @@
    "lon": 26.9823,
    "timezone": "Europe/Sofia",
    "madhab": "shafi",
-   "source": "grandmufti.bg (Главное муфтийство Болгарии — официальная таблица)",
-   "kind": "official"
+   "source": "grandmufti.bg (расчёт по методике Главного муфтийства Болгарии)",
+   "kind": "calculated"
   },
   {
    "slug": "bg/kneja",
@@ -13733,8 +13733,8 @@
    "lon": 24.0745,
    "timezone": "Europe/Sofia",
    "madhab": "shafi",
-   "source": "grandmufti.bg (Главное муфтийство Болгарии — официальная таблица)",
-   "kind": "official"
+   "source": "grandmufti.bg (расчёт по методике Главного муфтийства Болгарии)",
+   "kind": "calculated"
   },
   {
    "slug": "bg/kotel",
@@ -13744,8 +13744,8 @@
    "lon": 26.4492,
    "timezone": "Europe/Sofia",
    "madhab": "shafi",
-   "source": "grandmufti.bg (Главное муфтийство Болгарии — официальная таблица)",
-   "kind": "official"
+   "source": "grandmufti.bg (расчёт по методике Главного муфтийства Болгарии)",
+   "kind": "calculated"
   },
   {
    "slug": "bg/krumovgrad",
@@ -13755,8 +13755,8 @@
    "lon": 25.6546,
    "timezone": "Europe/Sofia",
    "madhab": "shafi",
-   "source": "grandmufti.bg (Главное муфтийство Болгарии — официальная таблица)",
-   "kind": "official"
+   "source": "grandmufti.bg (расчёт по методике Главного муфтийства Болгарии)",
+   "kind": "calculated"
   },
   {
    "slug": "bg/kubrat",
@@ -13766,8 +13766,8 @@
    "lon": 26.5007,
    "timezone": "Europe/Sofia",
    "madhab": "shafi",
-   "source": "grandmufti.bg (Главное муфтийство Болгарии — официальная таблица)",
-   "kind": "official"
+   "source": "grandmufti.bg (расчёт по методике Главного муфтийства Болгарии)",
+   "kind": "calculated"
   },
   {
    "slug": "bg/kardjali",
@@ -13777,8 +13777,8 @@
    "lon": 25.3722,
    "timezone": "Europe/Sofia",
    "madhab": "shafi",
-   "source": "grandmufti.bg (Главное муфтийство Болгарии — официальная таблица)",
-   "kind": "official"
+   "source": "grandmufti.bg (расчёт по методике Главного муфтийства Болгарии)",
+   "kind": "calculated"
   },
   {
    "slug": "bg/lovech",
@@ -13788,8 +13788,8 @@
    "lon": 24.7154,
    "timezone": "Europe/Sofia",
    "madhab": "shafi",
-   "source": "grandmufti.bg (Главное муфтийство Болгарии — официальная таблица)",
-   "kind": "official"
+   "source": "grandmufti.bg (расчёт по методике Главного муфтийства Болгарии)",
+   "kind": "calculated"
   },
   {
    "slug": "bg/madan",
@@ -13799,8 +13799,8 @@
    "lon": 24.9394,
    "timezone": "Europe/Sofia",
    "madhab": "shafi",
-   "source": "grandmufti.bg (Главное муфтийство Болгарии — официальная таблица)",
-   "kind": "official"
+   "source": "grandmufti.bg (расчёт по методике Главного муфтийства Болгарии)",
+   "kind": "calculated"
   },
   {
    "slug": "bg/montana",
@@ -13810,8 +13810,8 @@
    "lon": 23.2203,
    "timezone": "Europe/Sofia",
    "madhab": "shafi",
-   "source": "grandmufti.bg (Главное муфтийство Болгарии — официальная таблица)",
-   "kind": "official"
+   "source": "grandmufti.bg (расчёт по методике Главного муфтийства Болгарии)",
+   "kind": "calculated"
   },
   {
    "slug": "bg/nikipol",
@@ -13821,8 +13821,8 @@
    "lon": 24.8997,
    "timezone": "Europe/Sofia",
    "madhab": "shafi",
-   "source": "grandmufti.bg (Главное муфтийство Болгарии — официальная таблица)",
-   "kind": "official"
+   "source": "grandmufti.bg (расчёт по методике Главного муфтийства Болгарии)",
+   "kind": "calculated"
   },
   {
    "slug": "bg/novazagora",
@@ -13832,8 +13832,8 @@
    "lon": 26.009,
    "timezone": "Europe/Sofia",
    "madhab": "shafi",
-   "source": "grandmufti.bg (Главное муфтийство Болгарии — официальная таблица)",
-   "kind": "official"
+   "source": "grandmufti.bg (расчёт по методике Главного муфтийства Болгарии)",
+   "kind": "calculated"
   },
   {
    "slug": "bg/novipazar",
@@ -13843,8 +13843,8 @@
    "lon": 27.1956,
    "timezone": "Europe/Sofia",
    "madhab": "shafi",
-   "source": "grandmufti.bg (Главное муфтийство Болгарии — официальная таблица)",
-   "kind": "official"
+   "source": "grandmufti.bg (расчёт по методике Главного муфтийства Болгарии)",
+   "kind": "calculated"
   },
   {
    "slug": "bg/pazardzhik",
@@ -13854,8 +13854,8 @@
    "lon": 24.3318,
    "timezone": "Europe/Sofia",
    "madhab": "shafi",
-   "source": "grandmufti.bg (Главное муфтийство Болгарии — официальная таблица)",
-   "kind": "official"
+   "source": "grandmufti.bg (расчёт по методике Главного муфтийства Болгарии)",
+   "kind": "calculated"
   },
   {
    "slug": "bg/pleven",
@@ -13865,8 +13865,8 @@
    "lon": 24.618,
    "timezone": "Europe/Sofia",
    "madhab": "shafi",
-   "source": "grandmufti.bg (Главное муфтийство Болгарии — официальная таблица)",
-   "kind": "official"
+   "source": "grandmufti.bg (расчёт по методике Главного муфтийства Болгарии)",
+   "kind": "calculated"
   },
   {
    "slug": "bg/plovdiv",
@@ -13876,8 +13876,8 @@
    "lon": 24.7499,
    "timezone": "Europe/Sofia",
    "madhab": "shafi",
-   "source": "grandmufti.bg (Главное муфтийство Болгарии — официальная таблица)",
-   "kind": "official"
+   "source": "grandmufti.bg (расчёт по методике Главного муфтийства Болгарии)",
+   "kind": "calculated"
   },
   {
    "slug": "bg/provadiya",
@@ -13887,8 +13887,8 @@
    "lon": 27.4439,
    "timezone": "Europe/Sofia",
    "madhab": "shafi",
-   "source": "grandmufti.bg (Главное муфтийство Болгарии — официальная таблица)",
-   "kind": "official"
+   "source": "grandmufti.bg (расчёт по методике Главного муфтийства Болгарии)",
+   "kind": "calculated"
   },
   {
    "slug": "bg/razgrad",
@@ -13898,8 +13898,8 @@
    "lon": 26.5231,
    "timezone": "Europe/Sofia",
    "madhab": "shafi",
-   "source": "grandmufti.bg (Главное муфтийство Болгарии — официальная таблица)",
-   "kind": "official"
+   "source": "grandmufti.bg (расчёт по методике Главного муфтийства Болгарии)",
+   "kind": "calculated"
   },
   {
    "slug": "bg/ruse",
@@ -13909,8 +13909,8 @@
    "lon": 25.9542,
    "timezone": "Europe/Sofia",
    "madhab": "shafi",
-   "source": "grandmufti.bg (Главное муфтийство Болгарии — официальная таблица)",
-   "kind": "official"
+   "source": "grandmufti.bg (расчёт по методике Главного муфтийства Болгарии)",
+   "kind": "calculated"
   },
   {
    "slug": "bg/svistov",
@@ -13920,8 +13920,8 @@
    "lon": 25.351,
    "timezone": "Europe/Sofia",
    "madhab": "shafi",
-   "source": "grandmufti.bg (Главное муфтийство Болгарии — официальная таблица)",
-   "kind": "official"
+   "source": "grandmufti.bg (расчёт по методике Главного муфтийства Болгарии)",
+   "kind": "calculated"
   },
   {
    "slug": "bg/silistra",
@@ -13931,8 +13931,8 @@
    "lon": 27.26,
    "timezone": "Europe/Sofia",
    "madhab": "shafi",
-   "source": "grandmufti.bg (Главное муфтийство Болгарии — официальная таблица)",
-   "kind": "official"
+   "source": "grandmufti.bg (расчёт по методике Главного муфтийства Болгарии)",
+   "kind": "calculated"
   },
   {
    "slug": "bg/sitovo",
@@ -13942,8 +13942,8 @@
    "lon": 27.0182,
    "timezone": "Europe/Sofia",
    "madhab": "shafi",
-   "source": "grandmufti.bg (Главное муфтийство Болгарии — официальная таблица)",
-   "kind": "official"
+   "source": "grandmufti.bg (расчёт по методике Главного муфтийства Болгарии)",
+   "kind": "calculated"
   },
   {
    "slug": "bg/sliven",
@@ -13953,8 +13953,8 @@
    "lon": 26.3154,
    "timezone": "Europe/Sofia",
    "madhab": "shafi",
-   "source": "grandmufti.bg (Главное муфтийство Болгарии — официальная таблица)",
-   "kind": "official"
+   "source": "grandmufti.bg (расчёт по методике Главного муфтийства Болгарии)",
+   "kind": "calculated"
   },
   {
    "slug": "bg/smolyan",
@@ -13964,8 +13964,8 @@
    "lon": 24.7127,
    "timezone": "Europe/Sofia",
    "madhab": "shafi",
-   "source": "grandmufti.bg (Главное муфтийство Болгарии — официальная таблица)",
-   "kind": "official"
+   "source": "grandmufti.bg (расчёт по методике Главного муфтийства Болгарии)",
+   "kind": "calculated"
   },
   {
    "slug": "bg/sofia",
@@ -13975,8 +13975,8 @@
    "lon": 23.3217,
    "timezone": "Europe/Sofia",
    "madhab": "shafi",
-   "source": "grandmufti.bg (Главное муфтийство Болгарии — официальная таблица)",
-   "kind": "official"
+   "source": "grandmufti.bg (расчёт по методике Главного муфтийства Болгарии)",
+   "kind": "calculated"
   },
   {
    "slug": "bg/starazagora",
@@ -13986,8 +13986,8 @@
    "lon": 25.6257,
    "timezone": "Europe/Sofia",
    "madhab": "shafi",
-   "source": "grandmufti.bg (Главное муфтийство Болгарии — официальная таблица)",
-   "kind": "official"
+   "source": "grandmufti.bg (расчёт по методике Главного муфтийства Болгарии)",
+   "kind": "calculated"
   },
   {
    "slug": "bg/tvarditza",
@@ -13997,8 +13997,8 @@
    "lon": 25.8979,
    "timezone": "Europe/Sofia",
    "madhab": "shafi",
-   "source": "grandmufti.bg (Главное муфтийство Болгарии — официальная таблица)",
-   "kind": "official"
+   "source": "grandmufti.bg (расчёт по методике Главного муфтийства Болгарии)",
+   "kind": "calculated"
   },
   {
    "slug": "bg/targoviste",
@@ -14008,8 +14008,8 @@
    "lon": 26.5723,
    "timezone": "Europe/Sofia",
    "madhab": "shafi",
-   "source": "grandmufti.bg (Главное муфтийство Болгарии — официальная таблица)",
-   "kind": "official"
+   "source": "grandmufti.bg (расчёт по методике Главного муфтийства Болгарии)",
+   "kind": "calculated"
   },
   {
    "slug": "bg/harmanli",
@@ -14019,8 +14019,8 @@
    "lon": 25.9015,
    "timezone": "Europe/Sofia",
    "madhab": "shafi",
-   "source": "grandmufti.bg (Главное муфтийство Болгарии — официальная таблица)",
-   "kind": "official"
+   "source": "grandmufti.bg (расчёт по методике Главного муфтийства Болгарии)",
+   "kind": "calculated"
   },
   {
    "slug": "bg/haskovo",
@@ -14030,8 +14030,8 @@
    "lon": 25.5557,
    "timezone": "Europe/Sofia",
    "madhab": "shafi",
-   "source": "grandmufti.bg (Главное муфтийство Болгарии — официальная таблица)",
-   "kind": "official"
+   "source": "grandmufti.bg (расчёт по методике Главного муфтийства Болгарии)",
+   "kind": "calculated"
   },
   {
    "slug": "bg/shumen",
@@ -14041,8 +14041,8 @@
    "lon": 26.9247,
    "timezone": "Europe/Sofia",
    "madhab": "shafi",
-   "source": "grandmufti.bg (Главное муфтийство Болгарии — официальная таблица)",
-   "kind": "official"
+   "source": "grandmufti.bg (расчёт по методике Главного муфтийства Болгарии)",
+   "kind": "calculated"
   },
   {
    "slug": "bg/yakoruda",
@@ -14052,8 +14052,8 @@
    "lon": 23.6678,
    "timezone": "Europe/Sofia",
    "madhab": "shafi",
-   "source": "grandmufti.bg (Главное муфтийство Болгарии — официальная таблица)",
-   "kind": "official"
+   "source": "grandmufti.bg (расчёт по методике Главного муфтийства Болгарии)",
+   "kind": "calculated"
   },
   {
    "slug": "bg/yambol",
@@ -14063,8 +14063,8 @@
    "lon": 26.5106,
    "timezone": "Europe/Sofia",
    "madhab": "shafi",
-   "source": "grandmufti.bg (Главное муфтийство Болгарии — официальная таблица)",
-   "kind": "official"
+   "source": "grandmufti.bg (расчёт по методике Главного муфтийства Болгарии)",
+   "kind": "calculated"
   },
   {
    "slug": "ru/nalchik",
